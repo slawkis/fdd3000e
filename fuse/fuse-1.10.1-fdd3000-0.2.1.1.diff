@@ -310,7 +310,7 @@ diff -Naru fuse-1.10.1/peripherals/disk/fdd3000.c fuse-1.10.1-fdd3000-0.2.1.1/pe
 +
 + fdd3000.c: The FDD3000 disk station emulator  
 + 
-+ This file is part of FDD3000 Emulator version 0.2.0
++ This file is part of FDD3000 Emulator version 0.2.x
 +
 + Copyright (C) 2018 by Sławomir Szczyrba <sszczyrba@gmail.com>
 +
@@ -510,7 +510,7 @@ diff -Naru fuse-1.10.1/peripherals/disk/fdd3000.h fuse-1.10.1-fdd3000-0.2.1.1/pe
 @@ -0,0 +1,73 @@
 +/******************************************************************************
 +
-+ This file is part of FDD3000 Emulator version 0.2.0
++ This file is part of FDD3000 Emulator version 0.2.x
 +
 + Copyright (C) 2018 by Sławomir Szczyrba <sszczyrba@gmail.com>
 +
@@ -590,7 +590,7 @@ diff -Naru fuse-1.10.1/peripherals/disk/fdd3boot.h fuse-1.10.1-fdd3000-0.2.1.1/p
 + 
 + fdd3boot.h: BootROM for the FDD3000 disk station
 +
-+ This file is part of FDD3000 Emulator version 0.2.0
++ This file is part of FDD3000 Emulator version 0.2.x
 +
 + FDD300Emu is free software: you can redistribute it and/or modify it under
 + the terms of the GNU Lesser General Public License as published by the Free
